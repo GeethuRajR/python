@@ -1,0 +1,5 @@
+l=int(input("enter the length:"))
+b=int(input("enter the breadth:"))
+perimeter=lambda l,b:2*(l+b)
+result=perimeter(l,b)
+print(result)

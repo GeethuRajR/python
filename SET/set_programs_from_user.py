@@ -1,0 +1,17 @@
+set1=set()
+set2=set()
+s1=int(input("enter the limit of set1:"))
+for i in range(s1):
+     set1_items=int(input("enter the items of set1:"))
+     set1.add(set1_items)
+s2=int(input("enter the limit of set2:"))
+for i in range(s2):
+     set2_items=int(input("enter the limit of set2:"))
+     set2.add(set2_items)
+print(set1)
+print(set2)
+print("Union of set1 and set2:",set1.union(set2))
+print("intersection of set1 and set2:",set1.intersection(set2))
+print("difference of set1-set2:",set1.difference(set2))
+print("difference of set2-set1:",set2.difference(set1))
+print("symmetric difference:",set1.symmetric_difference(set2))

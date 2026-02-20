@@ -1,0 +1,22 @@
+cts={
+    "student1":{"name":"amina",
+              "course":"ai",
+              "year":2025},
+    "student2":{"name":"geethu",
+              "course":"ai",
+              "year":2025},
+    "student3":{"name":"akash",
+              "course":"ai",
+              "year":2025},
+    "student4":{"name":"ameen",
+              "course":"ai",
+              "year":2025},
+    "student5":{"name":"anjana",
+              "course":"ai",
+              "year":2025}
+}
+print(cts["student2"]["name"])
+print(cts["student3"]["course"])
+print(cts["student4"]["year"])
+print(len(cts))
+print(type(cts))
